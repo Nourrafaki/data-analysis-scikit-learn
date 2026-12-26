@@ -8,8 +8,8 @@ Preprocessing, representation, modelling and evaluation on two public datasets: 
 
 | Model | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
-| Logistic regression (tuned) | 0.799 | 0.790 | 0.652 | 0.714 |
-| Random forest (tuned) | 0.805 | 0.827 | 0.623 | 0.711 |
+| Logistic regression (tuned) | 0.799 | 0.789 | 0.652 | 0.714 |
+| Random forest (tuned) | 0.804 | 0.827 | 0.623 | 0.711 |
 | Random forest, age not binned | **0.810** | 0.797 | **0.681** | **0.734** |
 
 **20 Newsgroups**: 6 categories, 3,403 training and 2,265 test documents.
